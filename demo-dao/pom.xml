@@ -7,27 +7,18 @@
 	<parent>
 		<groupId>com.guocan</groupId>
 		<artifactId>demo</artifactId>
-		<version>1.0.0</version>
+		<version>${revision}</version>
 	</parent>
-
 	<artifactId>demo-dao</artifactId>
+	<packaging>pom</packaging>
 	<name>demo-dao</name>
 	<url>http://maven.apache.org</url>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 	</properties>
-	<dependencies>
 
-		<dependency>
-			<groupId>com.baomidou</groupId>
-			<artifactId>mybatis-plus-boot-starter</artifactId>
-		</dependency>
-		
-		<!--MyBatis 联表查询 -->
-		<dependency>
-			<groupId>com.github.yulichang</groupId>
-			<artifactId>mybatis-plus-join-boot-starter</artifactId>
-		</dependency>
-
-	</dependencies>
+	<modules>
+		<module>demo-dao-entity</module>
+		<module>demo-dao-api</module>
+	</modules>
 </project>
